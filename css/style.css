@@ -1,0 +1,168 @@
+nav{
+    background-color: #ff4d00;
+    color: #fff8f0;
+    padding: 15px 30px;
+    border-top-left-radius: 15px ;
+    border-top-left-radius: 15px;
+    font-family:  sans-serif;  
+    justify-content: space-between;
+}
+*{
+    box-sizing: border-box;
+}
+.logo{
+    margin-right: 10px;
+    vertical-align: middle;
+}
+.li{
+    font-size: 25px;
+    font-weight: bold;
+    
+}
+nav a{
+    text-decoration: none;
+    color: #ffffff;
+    margin: 5px;
+   
+}
+a:hover{
+    color: yellow;
+}
+img{
+    width: 40px;
+    height: 40px;
+}
+body{
+    background-color: #fff8f0;
+    margin: 0px;
+    font-family: 'Kanit', sans-serif;
+}
+main{
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 40px 30px;
+}
+.nav{
+    margin-bottom: 40px;
+}
+.d-flex {
+    display: flex;
+    align-items: center;
+    
+}
+.b1{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid #ff4d00;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+}
+/* .burger1{
+    background-image: url(../images/amirali-mirhashemian-jh5XyK4Rr3Y-unsplash.jpg);
+} */
+.burger2{
+    background-image: url(../images/amirali-mirhashemian-sc5sTPMrVfk-unsplash.jpg);
+}
+.burger3{
+    background-image: url(../images/david-foodphototasty-E94j3rMcxlw-unsplash.jpg);
+}
+.burger4{
+    background-image: url(../images/amirali-mirhashemian-88YAXjnpvrM-unsplash.jpg);
+}
+.burger5{
+    background-image: url(../images/amirali-mirhashemian-JqnuWlHmDfE-unsplash.jpg);
+}
+.burger6{
+    background-image: url(../images/amirali-mirhashemian-pucP6jZSyV4-unsplash.jpg);
+}
+.product-image {
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    border: 5px solid #ff4d00;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.card{
+    position: relative;
+    width: 300px;
+    padding: 40px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+.card:hover{
+    transform: translateY(-10px);
+    z-index: 2;
+}
+.card::before {
+    content: '';
+    position: absolute;
+    top: -60px;
+    left: -60px;
+    width: 150px;
+    height: 150px;
+    background: #ff4d00;
+    border-radius: 50%;
+    z-index: -1;
+}
+.add{
+    justify-content: space-between;
+
+}
+.btn{
+    background: #ff4d00;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition:normal 0.3s;
+}
+.btn:hover{
+    background-color: #d63c00;
+
+}
+.fa-heart{
+    font-size: 25px;
+    color: #ff4d00;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+.fa-heart:hover{
+    transform: scale(1.5);
+}
+footer{
+    background-color: #212121;
+    color: aliceblue;
+    flex-direction: row;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+.info{
+    margin: 20px;
+    text-align: left;
+    min-width: 300px;
+}
+footer .info h4{
+    color: #ff4d00;
+}
+footer .info h3{
+    color: #ff4d00;
+}
+.icon i{
+    cursor: pointer;
+    font-size: 20px;
+    margin-right: 10px;
+}
+.icon i:hover{
+    color: #ff4d00;
+}
